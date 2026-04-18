@@ -1,0 +1,11 @@
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.23.0
+SpeechRecognition>=3.10.0
+
+# Microphone input (required for voice). On Windows if pip fails, try:
+#   pip install pipwin && pipwin install pyaudio
+PyAudio>=0.2.14
+
+# Optional: single-letter / text from air strokes (first run downloads models)
+# easyocr>=1.7.0
